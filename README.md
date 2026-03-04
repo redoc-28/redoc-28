@@ -1,46 +1,84 @@
 <h1 align="center">Hi 👋, I'm Mahadeva Prasad M M</h1>
-<h3 align="center">Full Stack Developer | JavaScript | Node.js | AI Enthusiast</h3>
+
+<p align="center">
+Full Stack Developer | JavaScript | Node.js | AI Enthusiast
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=redoc-28&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
-## 🚀 About Me
+# ⚡ About Me
 
-- 💻 Full Stack Developer
-- 🌱 Learning AI, Cloud and System Design
-- ⚡ Building SaaS and AI products
-- 📍 Mysore, India
-
----
-
-## 🛠 Tech Stack
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js)
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat-square&logo=next.js)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql)
+- 💻 Full Stack Developer  
+- 🚀 Building SaaS and AI products  
+- 🌱 Learning **AI, Cloud and System Design**  
+- 📍 Mysore, India  
 
 ---
 
-## 📊 GitHub Stats
+# 🚀 Tech Stack
 
-![Mahadeva's GitHub stats](https://github-readme-stats.vercel.app/api?username=redoc-28&show_icons=true&theme=radical)
+<p align="center">
 
----
+<img src="https://skillicons.dev/icons?i=js,nodejs,react,nextjs,postgres,docker,git,linux" />
 
-## 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=redoc-28&theme=radical)
+</p>
 
 ---
 
-## 📈 Contribution Graph
+# 🏆 GitHub Trophies
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=redoc-28&theme=react-dark)
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=redoc-28&theme=radical&row=1&column=7"/>
+
+</p>
 
 ---
 
-## 🌐 Connect with Me
+# 📊 GitHub Stats
 
-LinkedIn: https://linkedin.com  
-Portfolio: https://yourportfolio.com
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=redoc-28&show_icons=true&theme=radical"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redoc-28&layout=compact&theme=radical"/>
+
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=redoc-28&theme=radical&border_radius=10" />
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=redoc-28&theme=react-dark"/>
+
+---
+
+# 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/redoc-28/redoc-28/output/github-contribution-grid-snake.svg"/>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com">
+LinkedIn
+</a>
+
+</p>
