@@ -15,7 +15,7 @@ Full Stack Developer | JavaScript | Node.js | AI Enthusiast
 - 💻 Full Stack Developer  
 - 🚀 Building SaaS and AI products  
 - 🌱 Learning **AI, Cloud and System Design**  
-- 📍 Mysore, India  
+- 📍 Bengaluru, India  
 
 ---
 
