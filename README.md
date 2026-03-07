@@ -23,7 +23,7 @@ Full Stack Developer | JavaScript | Node.js | AI Enthusiast
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=js,nodejs,react,nextjs,postgres,docker,git,linux" />
+<img src="https://skillicons.dev/icons?i=js,nodejs,react,python,fastapi,postgres,docker,git,linux" />
 
 </p>
 
